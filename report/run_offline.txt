@@ -1,0 +1,23 @@
+content-desc="Waiting for the walk to start: press Play on the GPX route (19 fixes ignored so far)."
+== offline started 21:35:09
+-- offline after ENTER:
+content-desc="Week 8 · Geofence"
+content-desc="Offline"
+content-desc="Geofence: INSIDE | Distance to centre (as the app sees it) | 46 m | Reported accuracy | ±5 m | Events waiting in the queue | 1"
+content-desc="Measurement sheet · interval 1 s | Location updates received | 63 | Run duration (first to last fix) | 76.9 s | Mean actual interval | 1.24 s | Location-update bytes (estimated, if every fix were sent) | 6358 B | Geofence event bytes (actual request bodies) | 0 B in 0 calls | Detection delay, enter (estimated) | 0.8 s | Detection delay, exit (estimated) | – s | Event bytes update when you stop the run or go back online."
+-- server events while offline:
+{"events":[]}
+-- after going online:
+content-desc="Geofence: INSIDE | Distance to centre (as the app sees it) | 32 m | Reported accuracy | ±5 m | Events waiting in the queue | 0"
+-- server events after online:
+{"events":[{"id":1,"idem_key":"8a0606a7-30aa-4968-9817-700024e2cfba","fence_id":"campus-gate","type":"enter","at":"2026-11-29T16:06:00.629655Z","received_at":"2026-11-29T16:06:29.727+00:00"}]}
+played 201 points in 200.0 s
+== offline end 21:38:42
+content-desc="End of the route: run stopped. Copy the numbers below."
+content-desc="Geofence: outside | Distance to centre (as the app sees it) | 200 m | Reported accuracy | ±5 m | Events waiting in the queue | 0"
+content-desc="Measurement sheet · interval 1 s | Location updates received | 162 | Run duration (first to last fix) | 200.0 s | Mean actual interval | 1.24 s | Location-update bytes (estimated, if every fix were sent) | 16348 B | Geofence event bytes (actual request bodies) | 251 B in 2 calls | Detection delay, enter (estimated) | 0.8 s | Detection delay, exit (estimated) | 0.7 s | Event bytes update when you stop the run or go back online."
+content-desc="Events this run | ENTER · estimated delay 0.8 s · fix #42 · queued offline | EXIT · estimated delay 0.7 s · fix #123"
+-- server events:
+{"events":[{"id":1,"idem_key":"8a0606a7-30aa-4968-9817-700024e2cfba","fence_id":"campus-gate","type":"enter","at":"2026-11-29T16:06:00.629655Z","received_at":"2026-11-29T16:06:29.727+00:00"},{"id":2,"idem_key":"242a2484-6578-4217-9fb1-0d89cb50e610","fence_id":"campus-gate","type":"exit","at":"2026-11-29T16:07:40.691333Z","received_at":"2026-11-29T16:07:42.800+00:00"}]}
+-- server stats:
+{"endpoints":{"POST /w8/reset":{"calls":1,"req_bytes":2,"resp_bytes":12},"GET /w8/events":{"calls":3,"req_bytes":0,"resp_bytes":576},"POST /w8/events":{"calls":2,"req_bytes":251,"resp_bytes":413},"GET /w8/stats":{"calls":2,"req_bytes":0,"resp_bytes":452}}}

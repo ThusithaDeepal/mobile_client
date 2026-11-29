@@ -1,0 +1,12 @@
+content-desc="Waiting for the walk to start: press Play on the GPX route (4 fixes ignored so far)."
+== 5s started 21:22:59
+played 201 points in 200.0 s
+== 5s end 21:26:32
+content-desc="End of the route: run stopped. Copy the numbers below."
+content-desc="Geofence: outside | Distance to centre (as the app sees it) | 199 m | Reported accuracy | ±5 m | Events waiting in the queue | 0"
+content-desc="Measurement sheet · interval 5 s | Location updates received | 40 | Run duration (first to last fix) | 199.9 s | Mean actual interval | 5.12 s | Location-update bytes (estimated, if every fix were sent) | 4040 B | Geofence event bytes (actual request bodies) | 251 B in 2 calls | Detection delay, enter (estimated) | 1.7 s | Detection delay, exit (estimated) | 4.8 s | Event bytes update when you stop the run or go back online."
+content-desc="Events this run | ENTER · estimated delay 1.7 s · fix #11 | EXIT · estimated delay 4.8 s · fix #31"
+-- server events:
+{"events":[{"id":1,"idem_key":"aebb23ae-1ab7-477b-9394-0915e2cb2671","fence_id":"campus-gate","type":"enter","at":"2026-11-29T15:53:51.071326Z","received_at":"2026-11-29T15:53:53.077+00:00"},{"id":2,"idem_key":"c74dd823-867c-40e5-a0fa-8a7e752a9d75","fence_id":"campus-gate","type":"exit","at":"2026-11-29T15:55:33.329377Z","received_at":"2026-11-29T15:55:35.347+00:00"}]}
+-- server stats:
+{"endpoints":{"POST /w8/reset":{"calls":1,"req_bytes":2,"resp_bytes":12},"POST /w8/events":{"calls":2,"req_bytes":251,"resp_bytes":413},"GET /w8/stats":{"calls":1,"req_bytes":0,"resp_bytes":137},"GET /w8/events":{"calls":1,"req_bytes":0,"resp_bytes":371}}}
