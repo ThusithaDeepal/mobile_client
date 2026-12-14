@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:mobile_client/w10/offload_lab_screen.dart';
 
 import 'api/api_client.dart';
 import 'api/api_exceptions.dart';
@@ -21,7 +22,7 @@ class App extends StatelessWidget {
     // Week 5 Part 2: turns on state restoration for the whole app.
     restorationScopeId: 'app',
     theme: ThemeData(useMaterial3: true, colorSchemeSeed: Colors.indigo),
-    home: const ItemsScreen(),
+    home: const OffloadLabScreen(),
   );
 }
 
